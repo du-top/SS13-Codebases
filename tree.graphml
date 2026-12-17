@@ -2267,7 +2267,7 @@
 					<port name="p2"/>
 				</node>
 				<node id="n0::n165">
-					<data key="d0">77</data>
+					<data key="d0">165</data>
 					<data key="d4">
 						<x:List>
 							<y:Label Text="AquilaStation" LayoutParameter="{y:GraphMLReference 3}" Style="{y:GraphMLReference 4}"/>
@@ -3915,7 +3915,7 @@
 					<port name="p1"/>
 				</node>
 				<node id="n0::n164">
-					<data key="d0">138</data>
+					<data key="d0">164</data>
 					<data key="d4">
 						<x:List>
 							<y:Label Text="Iskhod Outpost" LayoutParameter="{y:GraphMLReference 3}" Style="{y:GraphMLReference 4}"/>
