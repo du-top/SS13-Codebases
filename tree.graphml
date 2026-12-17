@@ -2266,13 +2266,11 @@
 					</port>
 					<port name="p2"/>
 				</node>
-				<node id="n0::n164">
-					<data key="d0">163</data>
+				<node id="n0::n165">
+					<data key="d0">77</data>
 					<data key="d4">
 						<x:List>
-							<y:Label LayoutParameter="{x:Static y:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
-								<y:Label.Text>AquilaStation</y:Label.Text>
-							</y:Label>
+							<y:Label Text="AquilaStation" LayoutParameter="{y:GraphMLReference 3}" Style="{y:GraphMLReference 4}"/>
 						</x:List>
 					</data>
 					<data key="d5">
@@ -2281,7 +2279,17 @@
 					<data key="d7">
 						<GraphvizNodeStyle:GraphvizNodeStyle shape="ellipse"/>
 					</data>
-					<port name="p0"/>
+					<port name="p0">
+						<data key="d16">
+							<y:FreeNodePortLocationModelParameter Ratio="0.44141553472523065,0.9940941830129257"/>
+						</data>
+					</port>
+					<port name="p1">
+						<data key="d16">
+							<y:FreeNodePortLocationModelParameter Ratio="0.5585844652747777,0.005905816987074238"/>
+						</data>
+					</port>
+					<port name="p2"/>
 				</node>
 				<node id="n0::n77">
 					<data key="d0">78</data>
@@ -3906,7 +3914,7 @@
 					</port>
 					<port name="p1"/>
 				</node>
-				<node id="n0::n165">
+				<node id="n0::n164">
 					<data key="d0">138</data>
 					<data key="d4">
 						<x:List>
@@ -6699,7 +6707,7 @@
 						</yjs:PolylineEdgeStyle>
 					</data>
 				</edge>
-				<edge id="n0::147" source="n0::n86" target="n0::n165" sourceport="p2" targetport="p1">
+				<edge id="n0::e164" source="n0::n86" target="n0::n164" sourceport="p2" targetport="p1">
 					<data key="d13">
 						<yjs:PolylineEdgeStyle stroke="#FFFFFFFF" targetArrow="{y:GraphMLReference 16}">
 							<yjs:PolylineEdgeStyle.sourceArrow>
@@ -7248,6 +7256,19 @@
 							</yjs:PolylineEdgeStyle.targetArrow>
 							<yjs:PolylineEdgeStyle.sourceArrow>
 								<yjs:Arrow stroke="RED" fill="RED" type="NONE"/>
+							</yjs:PolylineEdgeStyle.sourceArrow>
+						</yjs:PolylineEdgeStyle>
+					</data>
+				</edge>
+				<edge id="n0::e146" source="n0::n76" target="n0::n165" sourceport="p2" targetport="p1">
+					<data key="d13">
+						<yjs:PolylineEdgeStyle stroke="#FFFFFFFF" targetArrow="{y:GraphMLReference 16}">
+							<yjs:PolylineEdgeStyle.sourceArrow>
+								<yjs:Arrow type="NONE">
+									<yjs:Arrow.stroke>
+										<yjs:Stroke fill="WHITE" lineCap="SQUARE"/>
+									</yjs:Arrow.stroke>
+								</yjs:Arrow>
 							</yjs:PolylineEdgeStyle.sourceArrow>
 						</yjs:PolylineEdgeStyle>
 					</data>
@@ -8510,18 +8531,5 @@
 				<y:GraphMLReference ResourceKey="34"/>
 			</data>
 		</edge>
-				<edge id="n0::e146" source="n0::n76" target="n0::n164" sourceport="p0" targetport="p0">
-					<data key="d13">
-						<yjs:PolylineEdgeStyle stroke="#FFFFFFFF" targetArrow="{y:GraphMLReference 10}">
-							<yjs:PolylineEdgeStyle.sourceArrow>
-								<yjs:Arrow type="NONE">
-									<yjs:Arrow.stroke>
-										<yjs:Stroke fill="WHITE" lineCap="SQUARE"/>
-									</yjs:Arrow.stroke>
-								</yjs:Arrow>
-							</yjs:PolylineEdgeStyle.sourceArrow>
-						</yjs:PolylineEdgeStyle>
-					</data>
-				</edge>
 	</graph>
 </graphml>
